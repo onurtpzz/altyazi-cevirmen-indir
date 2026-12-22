@@ -1,0 +1,1 @@
+# altyazi-cevirmen-indir
