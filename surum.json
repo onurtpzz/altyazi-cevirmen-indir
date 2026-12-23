@@ -1,12 +1,11 @@
 {
-  "kod": 33,
-  "ad": "0.9.7",
-  "dosya": "AltyaziCevirmen-0.9.7-herkes.apk",
-  "boyut": 43130009,
-  "sha256": "de2286e79b4401fb10b4d8ad9f4fe12436be38aae090d034de4b791ba5b1ceb0",
+  "kod": 34,
+  "ad": "0.9.8",
+  "dosya": "AltyaziCevirmen-0.9.8-herkes.apk",
+  "boyut": 43142885,
+  "sha256": "8058ecfa3ffb8ba914c37a09a8ca2df4aa9ad59bc92ce1ffcee7866ec12fcdf4",
   "notlar": [
-    "Yeni sürümler artık uygulamanın içinden kurulur",
-    "Oynadığın oyunu tanıyıp hazır Türkçesini önerir",
-    "Hazır çevirisi olan altyazılar daha çabuk çıkar"
+    "Altyazının yerini kendisi bulur; okuma alanını elle ayarlamak gerekmez",
+    "Ekranı çevir: menü, görev ve mektupları istediğinde bir kez çevirir"
   ]
 }

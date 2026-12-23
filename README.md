@@ -4,7 +4,7 @@ PS5 oyunlarının İngilizce altyazılarını Android TV'de Türkçeye çevirir.
 
 ## İndir
 
-**[AltyaziCevirmen-0.9.7-herkes.apk](https://github.com/onurtpzz/altyazi-cevirmen-indir/raw/main/AltyaziCevirmen-0.9.7-herkes.apk)**
+**[AltyaziCevirmen-0.9.8-herkes.apk](https://github.com/onurtpzz/altyazi-cevirmen-indir/raw/main/AltyaziCevirmen-0.9.8-herkes.apk)**
 
 1. Dosyayı TV'ye indir ve aç (USB bellekle ya da TV'deki bir tarayıcıyla).
 2. TV sorarsa "bilinmeyen uygulamaları yükle" iznini ver.
@@ -23,7 +23,7 @@ Girdiğin hesap bilgileri sadece TV'nde durur.
 
 ## Kaynak kod ve lisans
 
-Bu sürümün kaynak kodu: [AltyaziCevirmen-0.9.7-kaynak.zip](https://github.com/onurtpzz/altyazi-cevirmen-indir/raw/main/AltyaziCevirmen-0.9.7-kaynak.zip). Lisans: **AGPL-3.0** ([LICENSE](LICENSE)).
+Bu sürümün kaynak kodu: [AltyaziCevirmen-0.9.8-kaynak.zip](https://github.com/onurtpzz/altyazi-cevirmen-indir/raw/main/AltyaziCevirmen-0.9.8-kaynak.zip). Lisans: **AGPL-3.0** ([LICENSE](LICENSE)).
 
 - Remote Play motoru: [chiaki-ng](https://github.com/streetpea/chiaki-ng). Yamalar ve derleme betiği kaynak zip'inin içinde.
 - Hazır oyun çevirileri ve bazı metin kuralları: [Oyun Çevirmen](https://github.com/ozzinvincible/oyuncevirmen). Çeviriler bu depoda değildir; uygulama onları kendi kaynağından indirir.
